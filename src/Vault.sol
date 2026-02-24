@@ -30,7 +30,6 @@ contract Vault is Initializable, OwnableUpgradeable, UUPSUpgradeable {
 
     function initialize(address admin, address proposer, address sweeper) external initializer {
         __Ownable_init(msg.sender);
-        __UUPSUpgradeable_init();
         transferOwnership(address(new Timelock(admin, proposer)));
 
         _setSweeper(sweeper);

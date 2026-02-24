@@ -1,0 +1,33 @@
+# Foundry
+/cache/
+/out/
+/broadcast/
+/coverage/
+/coverage_lcov.info
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build artifacts
+*.zip
+*.tar.gz
